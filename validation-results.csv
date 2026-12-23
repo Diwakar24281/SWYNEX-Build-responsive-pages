@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,exit 0 and 24 detail pages,exit=0; pages=24; Built 24 service pages in <temp>/out,PASS,evidence/T01.log
+T02,Missing or empty input,"build fails, names price, 0 pages",exit=1; pages=0; Build failed: line 2: invalid price '',PASS,evidence/T02.log
+T03,Constraint violation,"build fails, names duration_min, 0 pages",exit=1; pages=0; Build failed: line 2: invalid duration_min '-5',PASS,evidence/T03.log
+T04,Layout at 360px,no horizontal scrolling,page width 360px,PASS,evidence/mobile.png
+T05,Layout at 1280px,no horizontal scrolling,page width 1280px,PASS,evidence/desktop.png
+T06,Keyboard navigation,"skip link first, then open first service",first Tab: Skip to content; then Tab+Enter opened SERVICE-0001.html,PASS,evidence/T06.log

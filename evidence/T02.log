@@ -1,0 +1,6 @@
+INPUT:
+service_id,name,duration_min,price,available_slot
+SERVICE-0001,Sample A,84,,11:00
+
+RESULT:
+exit=1; pages=0; Build failed: line 2: invalid price ''
